@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+  <defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eee6db"/><stop offset="1" stop-color="#d7c7b1"/></linearGradient></defs>
+  <rect width="1000" height="600" fill="#fff"/>
+  <rect width="1000" height="78" fill="#fff"/>
+  <text x="52" y="50" font-family="Arial" font-size="30" font-weight="bold" fill="#5a4637">DOMA</text>
+  <text x="602" y="47" font-family="Arial" font-size="17" fill="#44382f">Каталог　 О нас　 Доставка</text>
+  <rect y="78" width="1000" height="435" fill="url(#wall)"/>
+  <rect x="585" y="125" width="300" height="225" fill="#aac4c2"/>
+  <rect x="605" y="145" width="260" height="185" fill="#cfe0d8"/>
+  <path d="M735 145v185M605 238h260" stroke="#fff" stroke-width="12"/>
+  <rect x="620" y="390" width="310" height="83" rx="18" fill="#8e765d"/>
+  <rect x="650" y="350" width="235" height="65" rx="22" fill="#b49a7e"/>
+  <rect x="653" y="465" width="20" height="48" fill="#594739"/><rect x="885" y="465" width="20" height="48" fill="#594739"/>
+  <rect x="500" y="475" width="430" height="38" rx="18" fill="#cbb697"/>
+  <text x="54" y="270" font-family="Arial" font-size="43" font-weight="bold" fill="#40372f">Уютный дом</text>
+  <text x="54" y="322" font-family="Arial" font-size="43" font-weight="bold" fill="#40372f">начинается здесь</text>
+  <rect x="54" y="355" width="200" height="54" rx="7" fill="#6c8065"/>
+  <text x="88" y="390" font-family="Arial" font-size="19" font-weight="bold" fill="#fff">Смотреть каталог</text>
+  <rect y="513" width="1000" height="87" fill="#fff"/>
+  <text x="90" y="562" font-family="Arial" font-size="21" font-weight="bold" fill="#44382f">Диваны</text>
+  <text x="330" y="562" font-family="Arial" font-size="21" font-weight="bold" fill="#44382f">Столы</text>
+  <text x="550" y="562" font-family="Arial" font-size="21" font-weight="bold" fill="#44382f">Освещение</text>
+  <text x="790" y="562" font-family="Arial" font-size="21" font-weight="bold" fill="#44382f">Декор</text>
+</svg>
