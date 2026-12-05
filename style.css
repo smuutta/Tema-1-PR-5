@@ -43,6 +43,23 @@ body {
   font-size: 24px;
 }
 
+.countdown {
+  margin: 0 0 16px;
+}
+
+.countdown p {
+  margin: 0 0 6px;
+  color: #d0d0d0;
+  font-size: 14px;
+}
+
+.countdown samp {
+  display: inline-block;
+  color: #f2b84b;
+  font-size: 28px;
+  letter-spacing: 3px;
+  transition: opacity 0.2s ease;
+}
 h1 {
   margin: 0;
   font-size: 38px;
@@ -165,26 +182,6 @@ h2 {
   margin: 4px;
 }
 
-.menu a,
-.contact {
-  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
-}
-
-.menu a:hover,
-.contact:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 16px #11111144;
-}
-
-.menu a:active,
-.contact:active {
-  transform: translateY(0) scale(0.97);
-}
-
-.scroll-effects .scroll-animate:not(.animate__animated) {
-  opacity: 0;
-}
-
 @media (max-width: 650px) {
   .header {
     padding: 18px 10px 26px;
@@ -207,7 +204,24 @@ h2 {
     width: 100%;
   }
 
-  h1 {
+  .countdown {
+  margin: 0 0 16px;
+}
+
+.countdown p {
+  margin: 0 0 6px;
+  color: #d0d0d0;
+  font-size: 14px;
+}
+
+.countdown samp {
+  display: inline-block;
+  color: #f2b84b;
+  font-size: 28px;
+  letter-spacing: 3px;
+  transition: opacity 0.2s ease;
+}
+h1 {
     font-size: 32px;
   }
 
@@ -242,3 +256,25 @@ h2 {
     margin-left: -10px;
   }
 }
+
+.menu a,
+.contact {
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.menu a:hover,
+.contact:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px #11111144;
+}
+
+.menu a:active,
+.contact:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.scroll-effects .scroll-animate:not(.animate__animated) {
+  opacity: 0;
+}
+
+
